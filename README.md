@@ -35,3 +35,9 @@ The model is trained using a real-world healthcare dataset and deployed using St
 ---
 
 ## 📂 Project Structure
+├── app.py
+├── train_model.py
+├── model.pkl
+├── columns.pkl
+├── heart.csv
+├── requirements.txt
